@@ -1,7 +1,11 @@
 ## 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
 https://www.d3-graph-gallery.com/
+https://observablehq.com/@d3/circle-packing
+
+
 
 ## Sketch of Visual Dashboard
+
 
 
 ## Plot Ideas
