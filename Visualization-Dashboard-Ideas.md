@@ -1,8 +1,10 @@
 ## 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
 https://www.d3-graph-gallery.com/
 https://observablehq.com/@d3/circle-packing
-
-
+https://observablehq.com/@d3/treemap
+https://dc-js.github.io/dc.js/
+https://square.github.io/crossfilter/
+https://observablehq.com/@d3/zoomable-circle-packing
 
 ## Sketch of Visual Dashboard
 
