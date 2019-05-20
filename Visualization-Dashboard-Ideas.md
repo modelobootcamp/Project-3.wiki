@@ -1,9 +1,8 @@
 ## 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
   Screenshot Sample Plots:
- * https://github.com/modelobootcamp/Project-3/blob/master/images/dc-js_example1.png
- * https://github.com/modelobootcamp/Project-3/blob/master/images/zoomable-circle-packing_example2.png
- * https://github.com/modelobootcamp/Project-3/blob/master/images/zoomable-circle-packing_example3.png
- * https://github.com/modelobootcamp/Project-3/blob/master/images/heat-map-grid_example4.png
+  ![](https://github.com/modelobootcamp/Project-3/blob/master/images/dc-js_example1.png)
+  ![](https://github.com/modelobootcamp/Project-3/blob/master/images/zoomable-circle-packing_example3.png)
+  ![](https://github.com/modelobootcamp/Project-3/blob/master/images/heat-map-grid_example4.png)
   
   Resources:
 
