@@ -5,6 +5,7 @@
 * https://dc-js.github.io/dc.js/
 * https://square.github.io/crossfilter/
 * https://observablehq.com/@d3/zoomable-circle-packing
+* https://public.tableau.com/en-us/s/gallery/which-auto-manufacturers-have-recalled-most-cars?gallery=votd
 
 ***
 
@@ -22,5 +23,9 @@ Visual ideas (dashboard page with multiple charts that update with the same data
 * What is the user input to change multiple charts that update with same data?
   
 #### DETAILED FIGURES
-* plot a figure between PAID vs. FREE app options with TOTAL # of DOWNLOAD
+* Plot a figure to show # of Installs by Categories
+* Plot a figure to show # of Installs by Genres
+* Plot a figure to show Average Rating for each Genre
+* Plot
+* Plot a figure between PAID vs. FREE app options with TOTAL # of DOWNLOAD
 * 
