@@ -9,11 +9,8 @@
 * https://observablehq.com/@d3/zoomable-circle-packing
 * https://observablehq.com/@d3/treemap
 * https://public.tableau.com/en-us/s/gallery/which-auto-manufacturers-have-recalled-most-cars?gallery=votd
+* http://bl.ocks.org/oyyd/859fafc8122977a3afd6 - heatmap grid
 
-
-***
-
-## Sketch of Visual Dashboard
 
 
 
