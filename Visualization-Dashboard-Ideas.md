@@ -1,11 +1,15 @@
 ## 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
+* https://dc-js.github.io/dc.js/
+* “How to Create an Interactive Dashboard with Crossfilter and Dc.Js” by Louis Nicolle https://link.medium.com/4S244TFTQW
+* https://www.tutorialspoint.com/dcjs/dcjs_introduction_to_crossfilter.htm
+* https://square.github.io/crossfilter/
+* https://github.com/square/crossfilter/wiki/API-Reference
 * https://www.d3-graph-gallery.com/
 * https://observablehq.com/@d3/circle-packing
-* https://observablehq.com/@d3/treemap
-* https://dc-js.github.io/dc.js/
-* https://square.github.io/crossfilter/
 * https://observablehq.com/@d3/zoomable-circle-packing
+* https://observablehq.com/@d3/treemap
 * https://public.tableau.com/en-us/s/gallery/which-auto-manufacturers-have-recalled-most-cars?gallery=votd
+
 
 ***
 
