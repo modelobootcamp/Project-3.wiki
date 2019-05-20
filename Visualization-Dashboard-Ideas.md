@@ -1,4 +1,12 @@
 ## 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
+  Screenshot Sample Plots:
+ * https://github.com/modelobootcamp/Project-3/blob/master/images/dc-js_example1.png
+ * https://github.com/modelobootcamp/Project-3/blob/master/images/zoomable-circle-packing_example2.png
+ * https://github.com/modelobootcamp/Project-3/blob/master/images/zoomable-circle-packing_example3.png
+ * https://github.com/modelobootcamp/Project-3/blob/master/images/heat-map-grid_example4.png
+  
+  Resources:
+
 * https://dc-js.github.io/dc.js/
 * “How to Create an Interactive Dashboard with Crossfilter and Dc.Js” by Louis Nicolle https://link.medium.com/4S244TFTQW
 * https://www.tutorialspoint.com/dcjs/dcjs_introduction_to_crossfilter.htm
