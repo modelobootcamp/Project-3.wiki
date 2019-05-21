@@ -1,6 +1,6 @@
 ### Proposal Overview
  1. A brief articulation of your chosen topic and rationale
-  
+    We chose this topic because we wanted to look at what are some of the most popular google play app downloads to understand if there are any interesting finds within different categories and genres of app.  We gathered the data from Kaggle.com.
   
 ***
 
