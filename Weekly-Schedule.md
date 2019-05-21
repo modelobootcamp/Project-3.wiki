@@ -6,6 +6,7 @@ Finding inspiration
 “Sketching” your ideal visuals
 Creating a 1-page proposal
 
+ 
 ### Day 2 (Mon 5/20): 
 #### 1 - Create a 1-page proposal that includes:
 * A brief articulation of your chosen topic and rationale
@@ -15,15 +16,24 @@ Creating a 1-page proposal
 * A link to the primary GitHub repository you’ll be housing your work in
 #### 2 - Create workflow and identify and assign tasks to each team member
 
+ 
 ### Day 3-4 (Tue 5/21 - Wed 5/22):
 Project Work
-### Day 5-6 (Fri 5/22):
+ 
+ 
+### Day 5-6 (Thu 5/23 - Fri 5/24):
 Project Work
-### Day 5 (Thu 5/23):
+  
+
+### Day 7-8 ():
 Project Work
-### Day 6 (Fri 5/24):
-Project Work
-### Day 7 (Fri 5/24):
-Project Work
-### Day 8 (Fri 5/24):
-Project Work
+ 
+ 
+### Day 9-10 ():
+  Project Work
+  
+  
+### Day 11-12 ():
+  Wrap-Up
+  
+  Presentation Rehearsal
