@@ -18,15 +18,21 @@ Creating a 1-page proposal
 
  
 ### Day 3-4 (Tue 5/21 - Wed 5/22):
-Project Work
+End of Wed 9:30pm
+  cleaned data (Oleysa)
+  Working graphs for each person
+  Connie to have good understanding of crossfilter
  
  
 ### Day 5-6 (Thu 5/23 - Fri 5/24):
 Project Work
-  
+  HTML bootstrap template
+  working graphs
 
-### Day 7-8 ():
+
+### Day 7-8 (Sat-Sun):
 Project Work
+  gotomeeting
  
  
 ### Day 9-10 ():
